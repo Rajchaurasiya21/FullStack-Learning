@@ -1,0 +1,397 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f97316">
+
+    <title>Food Ninja | Delicious Food</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <link href="./style.css" rel="stylesheet">
+</head>
+
+<body class="bg-orange-500 text-gray-900 font-body">
+
+    <div class="grid md:grid-cols-4 lg:grid-cols-5 min-h-screen">
+
+        <!-- Sidebar -->
+        <aside class="md:col-span-1 bg-slate-800 text-white shadow-lg">
+
+            <nav class="md:sticky md:top-0">
+
+                <!-- Logo -->
+                <div class="flex justify-between items-center border-b border-gray-700">
+
+                    <h1 class="font-extrabold p-5 text-orange-500 text-2xl tracking-tight">
+                        <a href="#">Food Ninja<span class="text-white">.</span></a>
+                    </h1>
+
+                    <button id="burger"
+                        class="px-4 md:hidden"
+                        aria-label="Toggle navigation"
+                        aria-expanded="false"
+                        aria-controls="menu">
+
+                        <svg class="w-6 h-6" fill="none"
+                            stroke="currentColor" stroke-width="2"
+                            viewBox="0 0 24 24">
+                            <path d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+
+                    </button>
+
+                </div>
+
+                <!-- Navigation -->
+                <ul id="menu" class="hidden md:block text-sm mt-6 pb-6">
+
+                    <li class="font-extrabold text-orange-500 py-2">
+                        <a href="#" class="px-5 flex justify-end border-r-4 border-orange-500">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="py-2 mt-2">
+                        <a href="#latest" class="px-5 flex justify-end hover:text-orange-400 transition-all duration-300">
+                            Recipes
+                        </a>
+                    </li>
+
+                    <li class="py-2 mt-2">
+                        <a href="#popular" class="px-5 flex justify-end hover:text-orange-400 transition-all duration-300">
+                            Categories
+                        </a>
+                    </li>
+
+                    <li class="py-2 mt-2">
+                        <a href="#about" class="px-5 flex justify-end hover:text-orange-400 transition-all duration-300">
+                            About Us
+                        </a>
+                    </li>
+
+                    <li class="py-2 mt-2">
+                        <a href="#contact" class="px-5 flex justify-end hover:text-orange-400 transition-all duration-300">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="px-5 py-6 md:px-10 lg:px-14 md:col-span-3 lg:col-span-4">
+
+            <!-- Authentication -->
+            <div class="flex justify-center md:justify-end gap-3">
+
+                <a href="#"
+                    class="border-2 border-white text-white rounded-full py-2 px-5 uppercase text-xs font-extrabold hover:bg-white hover:text-orange-500 transition-all duration-300">
+                    Log In
+                </a>
+
+                <a href="#"
+                    class="bg-white text-orange-600 rounded-full py-2 px-5 uppercase text-xs font-extrabold hover:bg-orange-100 transition-all duration-300">
+                    Sign Up
+                </a>
+
+            </div>
+
+
+            <!-- Hero -->
+            <header class="mt-12 mb-12">
+
+                <p class="text-white font-extrabold uppercase tracking-widest text-sm">
+                    Welcome to Food Ninja
+                </p>
+
+                <h2 class="text-white text-5xl md:text-6xl font-black mt-3 tracking-tight">
+                    Recipes
+                </h2>
+
+                <h3 class="text-white text-3xl md:text-4xl font-extrabold mt-2">
+                    Made for Food Lovers.
+                </h3>
+
+                <p class="text-orange-100 mt-4 text-lg font-semibold max-w-xl">
+                    Discover delicious recipes, explore new flavours and make every meal special.
+                </p>
+
+            </header>
+
+
+            <!-- Latest Recipes -->
+            <section id="latest" class="mb-14">
+
+                <div class="flex justify-between items-center mb-6">
+
+                    <h4 class="font-black text-xl md:text-2xl text-white">
+                        Latest Recipes
+                    </h4>
+
+                    <a href="#popular" class="text-white font-bold text-sm hover:text-orange-100">
+                        View All →
+                    </a>
+
+                </div>
+
+
+                <div class="grid sm:grid-cols-2 xl:grid-cols-3 gap-6">
+
+
+                    <!-- Recipe 1 -->
+                    <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer group">
+
+                        <div class="overflow-hidden">
+                            <img
+                                src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600"
+                                alt="Italian pizza"
+                                loading="lazy"
+                                class="w-full h-44 object-cover group-hover:scale-105 transition-transform duration-500">
+                        </div>
+
+                        <div class="p-5">
+
+                            <h5 class="font-extrabold text-lg group-hover:text-orange-500 transition-colors">
+                                Italian Pizza
+                            </h5>
+
+                            <p class="text-gray-500 text-sm mt-1">
+                                Cheesy, crispy and delicious
+                            </p>
+
+                            <p class="text-orange-500 font-extrabold text-sm mt-3">
+                                25 mins · Easy
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Recipe 2 -->
+                    <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer group">
+
+                        <div class="overflow-hidden">
+                            <img
+                                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600"
+                                alt="Classic burger"
+                                loading="lazy"
+                                class="w-full h-44 object-cover group-hover:scale-105 transition-transform duration-500">
+                        </div>
+
+                        <div class="p-5">
+
+                            <h5 class="font-extrabold text-lg group-hover:text-orange-500 transition-colors">
+                                Classic Burger
+                            </h5>
+
+                            <p class="text-gray-500 text-sm mt-1">
+                                Juicy burger with fresh veggies
+                            </p>
+
+                            <p class="text-orange-500 font-extrabold text-sm mt-3">
+                                20 mins · Easy
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Recipe 3 -->
+                    <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer group">
+
+                        <div class="overflow-hidden">
+                            <img
+                                src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600"
+                                alt="Grilled food"
+                                loading="lazy"
+                                class="w-full h-44 object-cover group-hover:scale-105 transition-transform duration-500">
+                        </div>
+
+                        <div class="p-5">
+
+                            <h5 class="font-extrabold text-lg group-hover:text-orange-500 transition-colors">
+                                Grilled Specials
+                            </h5>
+
+                            <p class="text-gray-500 text-sm mt-1">
+                                Freshly grilled and full of flavour
+                            </p>
+
+                            <p class="text-orange-500 font-extrabold text-sm mt-3">
+                                30 mins · Medium
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- Popular Recipes -->
+            <section id="popular" class="mb-14">
+
+                <h4 class="font-black text-xl md:text-2xl text-white border-b border-orange-200 pb-3 mb-6">
+                    Most Popular
+                </h4>
+
+                <div class="grid sm:grid-cols-2 xl:grid-cols-3 gap-6">
+
+
+                    <!-- Recipe 4 -->
+                    <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer group">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600"
+                            alt="Hakka noodles"
+                            loading="lazy"
+                            class="w-full h-44 object-cover group-hover:scale-105 transition-transform duration-500">
+
+                        <div class="p-5">
+
+                            <h5 class="font-extrabold text-lg group-hover:text-orange-500">
+                                Hakka Noodles
+                            </h5>
+
+                            <p class="text-gray-500 text-sm mt-1">
+                                Hot, spicy and tasty
+                            </p>
+
+                            <p class="text-orange-500 font-extrabold text-sm mt-3">
+                                25 mins · Easy
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Recipe 5 -->
+                    <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer group">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600"
+                            alt="Indian thali"
+                            loading="lazy"
+                            class="w-full h-44 object-cover group-hover:scale-105 transition-transform duration-500">
+
+                        <div class="p-5">
+
+                            <h5 class="font-extrabold text-lg group-hover:text-orange-500">
+                                Indian Thali
+                            </h5>
+
+                            <p class="text-gray-500 text-sm mt-1">
+                                A complete Indian meal
+                            </p>
+
+                            <p class="text-orange-500 font-extrabold text-sm mt-3">
+                                35 mins · Medium
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Recipe 6 -->
+                    <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer group">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=600"
+                            alt="Fresh sandwich"
+                            loading="lazy"
+                            class="w-full h-44 object-cover group-hover:scale-105 transition-transform duration-500">
+
+                        <div class="p-5">
+
+                            <h5 class="font-extrabold text-lg group-hover:text-orange-500">
+                                Fresh Sandwich
+                            </h5>
+
+                            <p class="text-gray-500 text-sm mt-1">
+                                Loaded with fresh ingredients
+                            </p>
+
+                            <p class="text-orange-500 font-extrabold text-sm mt-3">
+                                15 mins · Easy
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- Explore Button -->
+            <div class="flex justify-center mt-10">
+
+                <a href="#latest"
+                    class="bg-white text-orange-600 font-extrabold uppercase text-xs tracking-wider px-8 py-4 rounded-full shadow-md hover:bg-orange-100 hover:scale-105 active:scale-95 transition-all duration-200">
+                    Explore More Recipes
+                </a>
+
+            </div>
+
+
+            <!-- Footer -->
+            <footer id="about" class="mt-16 border-t border-orange-200 pt-8 text-center">
+
+                <h2 class="text-white font-black text-2xl">
+                    Food Ninja.
+                </h2>
+
+                <p class="text-orange-100 text-sm mt-2 font-semibold">
+                    Good food. Great recipes. Happy cooking.
+                </p>
+
+                <p id="contact" class="text-orange-100 text-xs mt-4">
+                    © 2026 Food Ninja. All rights reserved.
+                </p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- Mobile Navigation -->
+    <script>
+        const burger = document.querySelector("#burger");
+        const menu = document.querySelector("#menu");
+
+        burger.addEventListener("click", () => {
+            const isHidden = menu.classList.toggle("hidden");
+            burger.setAttribute("aria-expanded", String(!isHidden));
+        });
+
+        menu.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", () => {
+                menu.classList.add("hidden");
+                burger.setAttribute("aria-expanded", "false");
+            });
+        });
+    </script>
+
+</body>
+</html>

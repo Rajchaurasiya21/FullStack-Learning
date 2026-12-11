@@ -1,0 +1,17 @@
+
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FF6363;
+  --color-secondary-100: #E2E2D5;
+  --color-secondary-200: #888883;
+  
+  --color-grey-100: #f3f4f6;
+  --color-grey-200: #e5e7eb;
+  --color-grey-300: #d1d5db;
+  --color-grey-600: #4b5563;
+  --color-grey-700: #374151;
+  --color-grey-900: #111827;
+
+  --font-body: "Nunito", sans-serif;
+}
